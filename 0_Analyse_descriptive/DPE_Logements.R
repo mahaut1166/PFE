@@ -1,6 +1,6 @@
 #install.packages(c("httr", "jsonlite"))
 library(httr)
-library(readr)
+#library(readr)
 library(dplyr)
 library(ggplot2)
 library(forcats) # Pour la fonction fct_lump
