@@ -1,8 +1,8 @@
-install.packages(c("httr", "jsonlite"))
+#install.packages(c("httr", "jsonlite"))
 library(httr)
 library(jsonlite)
 
-# URL de l'API (exemple générique)
+# URL de l'API
 # Téléchargement complet de la base
 url_stable <- "https://www.data.gouv.fr/api/1/datasets/r/ad4bb2f6-0f40-46d2-a636-8d2604532f74"
 # Utilisation d'un swagger pour récupérer quelques éléments
