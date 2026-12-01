@@ -2,6 +2,8 @@
 library(httr)
 #library(readr)
 library(dplyr)
+# BASE ADEME DES DPE
+
 library(ggplot2)
 library(forcats) # Pour la fonction fct_lump
 
