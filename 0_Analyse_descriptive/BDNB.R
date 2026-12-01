@@ -15,7 +15,8 @@ res <- GET(swagger, query = list(page = 1, page_size = 100)) # Status : 503 = pa
 # Vérifier le statut (200 = OK)
 if (status_code(res) == 200) {
   # Convertir le contenu JSON en liste R
-  data_json <- fromJSON(content(res, "text", encoding = "UTF-8"))
+  # data_json <- fromJSON(content(res, "text", encoding = "UTF-8"))
+  # 
   
   # Si les données sont dans un tableau, les extraire
   # (Cela dépend de la structure de l'API)
